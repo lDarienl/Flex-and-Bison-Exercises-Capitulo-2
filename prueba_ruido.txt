@@ -1,0 +1,2 @@
+E-mail: Foo-Bar's test; version2 vs VERSION2.
+C++ isn't C--. 123abc ABC123.
